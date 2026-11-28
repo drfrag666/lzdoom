@@ -1909,6 +1909,8 @@ MapFlagHandlers[] =
 	{ "compat_voodoozombies",			MITYPE_COMPATFLAG, 0, COMPATF2_VOODOO_ZOMBIES },
 	{ "compat_noacsargcheck",			MITYPE_COMPATFLAG, 0, COMPATF2_NOACSARGCHECK },
 	{ "compat_emulatemikoportals",		MITYPE_COMPATFLAG, 0, COMPATF2_EMULATEMIKOPORTALS },
+	{ "compat_nosoulceilbounce",		MITYPE_COMPATFLAG, 0, COMPATF2_NOSOULCEILBOUNCE },
+
 	{ "cd_start_track",					MITYPE_EATNEXT,	0, 0 },
 	{ "cd_end1_track",					MITYPE_EATNEXT,	0, 0 },
 	{ "cd_end2_track",					MITYPE_EATNEXT,	0, 0 },
@@ -2690,7 +2692,7 @@ void G_ParseMapInfo (FString basemapinfo)
 					COMPATF_MBFMONSTERMOVE | COMPATF_NOBLOCKFRIENDS | COMPATF_MASKEDMIDTEX | COMPATF_INVISIBILITY;
 
 				flags2 = COMPATF2_EXPLODE1 | COMPATF2_AVOID_HAZARDS | COMPATF2_STAYONLIFT | COMPATF2_POINTONLINE |
-				         COMPATF2_TRANSFERSECRET | COMPATF2_RESERVEDLINEFLAG;
+				         COMPATF2_TRANSFERSECRET | COMPATF2_RESERVEDLINEFLAG | COMPATF2_NOSOULCEILBOUNCE;
 			}
 			else if (length == 5 && !strnicmp("mbf21", data, 5))
 			{
