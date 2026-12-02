@@ -1381,7 +1381,7 @@ static int PatchThing (int thingy, int flags)
 				di->Amount = -1;
 				info->GetInfo()->DropItems = di;
 			}
-			else if ((int)val == -1)
+			else if ((int)val <= 0)
 			{
 				info->GetInfo()->DropItems = nullptr;
 			}
