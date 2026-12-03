@@ -24,12 +24,12 @@ jobs:
           build_type: Release
 
         - name: macOS
-          os: macos-14
+          os: macos-15
           deps_cmdline: brew install libvpx
           build_type: Release
 
         - name: macOS
-          os: macos-14
+          os: macos-15
           extra_options: -G Xcode -DDYN_OPENAL=OFF
           deps_cmdline: brew install libvpx
           build_type: Debug
