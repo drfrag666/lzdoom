@@ -3127,7 +3127,20 @@ void FSlide::HitSlideLine(line_t* ld)
 		tmmove = moveangle.ToVector(movelen);
 	}	
 	else
-	{	
+	{
+		if (slidemo->Level->i_compatflags2 & COMPATF2_GAPSQUEEZE)
+		{
+			// simulates original P_AproxDistance
+			double adx = fabs(tmmove.X);
+			double ady = fabs(tmmove.Y);
+			double approxlen = adx > ady ? adx + ady * 0.5 : ady + adx * 0.5;
+			DAngle d = deltaangle;
+			if (d.Degrees() < 0) d += DAngle::fromDeg(180.);
+			double newlen = approxlen * d.Cos();
+			tmmove = lineangle.ToVector(newlen);
+		}
+		else
+		{
 		// The compatibility option that used to be here had to be removed because
 		// with floating point math it was no longer possible to reproduce.
 
@@ -3163,6 +3176,7 @@ void FSlide::HitSlideLine(line_t* ld)
 			tmmove.Zero();
 		}
 #endif
+		}
 	}																// phares
 }
 

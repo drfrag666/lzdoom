@@ -132,6 +132,7 @@ CMPTMNU_BOOMUSEBLOCKING			= "Special lines block <use> without PassUse";
 CMPTMNU_BOOMSCROLLSTRICT		= "Use strict Boom scroller physics";
 CMPTMNU_NOSOULCEILBOUNCE		= "Lost Souls don't bounce off ceilings";
 CMPTMNU_NOCOUNTLOST				= "Don't count Lost Souls towards monster count";
+CMPTMNU_GAPSQUEEZE				= "Emulate vanilla/Boom gap squeeze";
 OPTVAL_LOWEST12					= "Lowest Possible Scale (1.2)";
 GLPREFMNU_MAPLIGHTMODE			= "Test old lighting modes";
 OPTVAL_STANDARD					= "Standard";
